@@ -1,6 +1,6 @@
 "use client";
 
-import { ToolLogEntry } from "@/types/agent";
+import { ToolLogEntry } from "../types/agent";
 
 interface Props {
   statusMessage: string;

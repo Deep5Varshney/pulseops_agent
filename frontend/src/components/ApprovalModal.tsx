@@ -1,6 +1,6 @@
 "use client";
 
-import { HitlInterruptPayload } from "@/types/agent";
+import { HitlInterruptPayload } from "../types/agent";
 
 interface Props {
   request: HitlInterruptPayload | null;

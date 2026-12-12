@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
-import { HitlInterruptPayload, ToolLogEntry, TriageReport } from "@/types/agent";
+import { HitlInterruptPayload, ToolLogEntry, TriageReport } from "../types/agent";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 

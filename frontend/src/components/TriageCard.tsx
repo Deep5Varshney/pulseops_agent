@@ -1,6 +1,6 @@
 "use client";
 
-import { TriageReport } from "@/types/agent";
+import { TriageReport } from "../types/agent";
 
 export function TriageCard({ report, finalOutcome }: { report: TriageReport | null; finalOutcome: string | null }) {
   if (!report && !finalOutcome) return null;
