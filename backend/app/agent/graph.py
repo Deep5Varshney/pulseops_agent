@@ -81,7 +81,20 @@ def plan_and_triage_node(state: AgentState) -> dict:
                 "approval_status": "pending",
             }
 
-        llm = ChatOpenAI(model=settings.model_name, api_key=settings.openai_api_key, temperature=0)
+        api_key = settings.groq_api_key or settings.openai_api_key
+        if not api_key:
+            raise RuntimeError(
+                "Missing GROQ_API_KEY (or OPENAI_API_KEY) in backend/.env. "
+                "Set GROQ_API_KEY to run live LLM triage."
+            )
+
+        base_url = settings.groq_base_url if settings.groq_api_key else None
+        llm = ChatOpenAI(
+            model=settings.model_name,
+            api_key=api_key,
+            base_url=base_url,
+            temperature=0,
+        )
 
         if step < state["max_steps"] and len(state["tool_logs"]) < 3:
             needed_tools = ["get_service_health", "list_service_releases", "get_incident_runbook"]
