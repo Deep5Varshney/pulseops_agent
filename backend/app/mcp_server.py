@@ -69,3 +69,8 @@ def get_incident_runbook(issue_type: str) -> dict:
 def perform_deployment_rollback(service_name: str, target_version: str, thread_id: str, note: str = "") -> dict:
     """Execute a rollback to a verified target version after human approval."""
     return apply_rollback_in_db(service_name=service_name, target_version=target_version, thread_id=thread_id, note=note)
+
+if __name__ == "__main__":
+    mcp.settings.host = "127.0.0.1"
+    mcp.settings.port = 8001
+    mcp.run(transport="streamable-http")
