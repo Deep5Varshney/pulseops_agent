@@ -3,7 +3,7 @@
 PulseOps is a full-stack agentic incident response application built for the Nebula9 Full Stack GenAI Intern build assignment. Given a production alert or incident report, it validates inputs against prompt-injection patterns, investigates service health, release history, and runbooks over **Model Context Protocol (MCP)** within a bounded step budget, produces a **Pydantic**-validated triage report, streams execution progress to a **Next.js + TypeScript** UI, and pauses via **LangGraph `interrupt()`** for **Human-in-the-Loop (HITL)** approval before mutating deployment state in **PostgreSQL**.
 
 ## Links
-- **Live Deployment:** `[PASTE_LIVE_FRONTEND_URL]`
+- **Live Deployment:** `https://pulseops-agent.vercel.app/`
 - **Demo Video:** `[PASTE_GOOGLE_DRIVE_VIEWER_LINK]`
 
 ---
