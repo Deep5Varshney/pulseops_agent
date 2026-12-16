@@ -31,7 +31,6 @@ def plan_and_triage_node(state: AgentState) -> dict:
         safe_incident = sanitize_untrusted_incident(state["incident_text"])
 
         if not settings.openai_api_key:
-            # Deterministic fallback planner so the app works reliably even without an external key in local smoke tests
             if step == 1:
                 log = {
                     "step": step,
@@ -130,8 +129,6 @@ def hitl_approval_node(state: AgentState) -> dict:
                 "approval_status": "not_required",
                 "final_outcome": f"Triage complete (no destructive action required): {report.get('root_cause_hypothesis', '')}",
             }
-
-        # Pause graph and wait for operator approval via Command(resume=...)
         decision = interrupt(
             {
                 "thread_id": state["thread_id"],

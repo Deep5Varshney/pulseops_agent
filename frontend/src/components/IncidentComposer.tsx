@@ -1,4 +1,3 @@
-// frontend/src/components/IncidentComposer.tsx
 "use client";
 
 import { useState } from "react";

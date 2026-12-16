@@ -9,5 +9,5 @@ class AgentState(TypedDict):
     max_steps: int
     tool_logs: list[dict[str, Any]]
     report: dict[str, Any] | None
-    approval_status: str | None  # pending | approved | rejected | not_required
+    approval_status: str | None  
     final_outcome: str | None
