@@ -4,7 +4,7 @@ PulseOps is a full-stack agentic incident response application built for the Neb
 
 ## Links
 - **Live Deployment:** `https://pulseops-agent.vercel.app/`
-- **Demo Video:** `[PASTE_GOOGLE_DRIVE_VIEWER_LINK]`
+- **Demo Video:** `https://www.loom.com/share/28b9cdc6f45a4b4fa96f57d642dad4aa`
 
 ---
 
